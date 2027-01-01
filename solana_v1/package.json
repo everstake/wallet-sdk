@@ -41,7 +41,7 @@
   "homepage": "https://github.com/everstake/wallet-sdk#readme",
   "dependencies": {
     "@solana/web3.js": "1.99.0",
-    "bignumber.js": "9.1.2",
+    "bignumber.js": "9.3.1",
     "superstruct": "2.0.2"
   },
   "overrides": {
