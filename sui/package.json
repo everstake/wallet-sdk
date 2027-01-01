@@ -40,7 +40,7 @@
   },
   "homepage": "https://github.com/everstake/wallet-sdk#readme",
   "dependencies": {
-    "@mysten/sui": "^1.24.0",
+    "@mysten/sui": "^1.45.2",
     "superstruct": "2.0.2"
   },
   "devDependencies": {
