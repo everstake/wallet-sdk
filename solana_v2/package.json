@@ -43,7 +43,7 @@
     "@solana-program/compute-budget": "^0.7.0",
     "@solana-program/stake": "^0.2.0",
     "@solana-program/system": "^0.7.0",
-    "@solana/kit": "^2.1.0"
+    "@solana/kit": "^2.3.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.7.0",
