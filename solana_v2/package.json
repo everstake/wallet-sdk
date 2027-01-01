@@ -41,7 +41,7 @@
   "homepage": "https://github.com/everstake/wallet-sdk#readme",
   "dependencies": {
     "@solana-program/compute-budget": "^0.7.0",
-    "@solana-program/stake": "^0.2.0",
+    "@solana-program/stake": "^0.11.0",
     "@solana-program/system": "^0.7.0",
     "@solana/kit": "^2.1.0"
   },
